@@ -1,0 +1,201 @@
+smiles,domain,trigger_condition,degradability_score,has_kill_switch
+[H]C(=NN([H])[H])OC(=O)OC([H])([H])C([H])([H])[H],agriculture,temperature > 30,0.36666666666666664,True
+[H]SSC([H])([H])C(=O)OC(=O)OC(=O)OC([H])([H])SC([H])([H])[H],water,pH > 8,0.40142857142857147,True
+[H]OC(=O)OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.34,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.3476190476190476,True
+[H]OC(=O)OC(=O)C([H])([H])[H],urban,moisture,0.30238095238095236,True
+[H]SC([H])(SC([H])([H])OC(=O)OOC([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.35090909090909095,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,UV_light,0.37589285714285714,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,oxidation,0.3476190476190476,True
+[H]OC(=O)N=C([H])N([H])C(=O)N([H])C(=O)C([H])([H])[H],agriculture,pH < 5,0.3170454545454546,True
+[H]OC(=O)OC([H])([H])C([H])([H])[H],urban,temperature > 40,0.34,True
+[H]OC([H])(OC([H])([H])N([H])C(=O)C([H])([H])[H])C([H])([H])[H],agriculture,temperature > 30,0.3291666666666666,True
+[H]SSC([H])([H])OC(=O)OC([H])([H])SC([H])([H])[H],water,oxidation,0.35944444444444446,True
+CCO,agriculture,pH < 5,0.19999999999999998,True
+[H]OC(=O)C([H])(S[H])SC([H])([H])OOC([H])([H])OC(=O)C([H])([H])[H],urban,temperature > 40,0.35487637362637364,True
+[H]SC([H])(SC([H])([H])OC([H])(C([H])([H])[H])C([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.2866666666666667,True
+[H]OC(=O)OC([H])([H])SSC([H])([H])OC([H])([H])C([H])([H])[H],water,pH > 8,0.3394805194805195,True
+[H]N=C([H])OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.31500000000000006,True
+[H]OB(O[H])C([H])([H])OOC([H])([H])OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.33079365079365075,True
+[H]N=C([H])OC([H])([H])C([H])([H])[H],agriculture,pH < 5,0.28,True
+CCO,water,UV_light,0.19999999999999998,True
+[H]OC([H])(OC([H])([H])OC([H])([H])C([H])([H])[H])C(=O)N([H])[H],agriculture,microbial_presence,0.3716666666666667,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.3476190476190476,True
+[H]OC([H])(OC([H])([H])N([H])C(=O)C([H])([H])[H])C([H])([H])[H],agriculture,temperature > 30,0.3291666666666666,True
+[H]SSC([H])([H])SC([H])([H])[H],water,UV_light,0.28,True
+[H]SSC([H])([H])OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.35944444444444446,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,pH > 8,0.3476190476190476,True
+CCO,agriculture,microbial_presence,0.19999999999999998,True
+[H]C(=O)OC(=O)SC([H])([H])[H],water,oxidation,0.3345238095238095,True
+[H]N=C([H])OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.31500000000000006,True
+[H]SSC([H])([H])OC([H])([H])C([H])([H])[H],water,oxidation,0.2875,True
+[H]OC([H])(OC([H])([H])N([H])N=C([H])OC(=O)OC([H])([H])C([H])([H])[H])C([H])([H])[H],agriculture,temperature > 30,0.3675824175824176,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,pH > 8,0.37589285714285714,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,pH > 8,0.37589285714285714,True
+[H]OOC([H])([H])C([H])(S[H])SC([H])([H])OB(O[H])C([H])([H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,moisture,0.3163636363636364,True
+[H]OC([H])(OC([H])([H])OC([H])([H])C([H])([H])[H])C([H])([H])[H],agriculture,pH < 5,0.34589285714285717,True
+[H]OC([H])(OC([H])([H])OC(=O)C([H])([H])[H])C([H])([H])[H],agriculture,microbial_presence,0.3708333333333333,True
+[H]OC([H])(OC([H])([H])N=C([H])OC([H])([H])C([H])([H])[H])C([H])([H])[H],agriculture,pH < 5,0.32722222222222225,True
+[H]OC([H])(OC([H])([H])OC([H])([H])C([H])([H])[H])C([H])([H])[H],agriculture,pH < 5,0.34589285714285717,True
+[H]OC(=O)N([H])C(=O)C([H])([H])[H],agriculture,microbial_presence,0.25952380952380955,True
+[H]C(=NN([H])[H])N([H])C(=O)C([H])([H])[H],agriculture,pH < 5,0.3011904761904761,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,oxidation,0.3476190476190476,True
+[H]C(=NN([H])[H])OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.3226190476190476,True
+[H]SSC([H])([H])OC([H])([H])C([H])([H])[H],water,UV_light,0.2875,True
+[H]OB(O[H])C([H])([H])OOC([H])([H])[H],urban,moisture,0.3053571428571428,True
+[H]OC(=O)N([H])C(=O)C([H])(O[H])OC([H])([H])OC([H])([H])C([H])([H])[H],agriculture,pH < 5,0.3762820512820513,True
+[H]OC([H])(OC([H])([H])N([H])N=C([H])N([H])C(=O)C([H])([H])[H])C(=O)N([H])[H],agriculture,pH < 5,0.3568681318681319,True
+[H]OB(O[H])C([H])([H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,temperature > 40,0.3075,True
+[H]C(=NN([H])[H])OC(=O)N=C([H])OC(=O)C([H])([H])[H],agriculture,pH < 5,0.3488636363636364,True
+[H]OB(O[H])C([H])([H])OC(=O)C([H])([H])[H],urban,temperature > 40,0.3348214285714286,True
+[H]C(=NC(=O)N([H])[H])OC([H])([H])C([H])([H])[H],agriculture,pH < 5,0.31607142857142856,True
+CCO,water,oxidation,0.19999999999999998,True
+[H]OC(=O)OC([H])([H])C(=O)OC(=O)SC([H])([H])[H],water,UV_light,0.36704545454545456,True
+[H]C(=NN([H])[H])N([H])C(=O)C([H])([H])[H],agriculture,pH < 5,0.3011904761904761,True
+CCO,water,pH > 8,0.19999999999999998,True
+[H]OB(OC(=O)OC([H])([H])SC([H])(S[H])C([H])([H])[H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,moisture,0.3498214285714286,True
+CCO,agriculture,microbial_presence,0.19999999999999998,True
+[H]OB(O[H])C([H])([H])OC(=O)C([H])(S[H])SC([H])([H])OC(=O)C([H])([H])[H],urban,temperature > 40,0.35714285714285715,True
+[H]N=C([H])N([H])C(=O)OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.35,True
+[H]SC([H])(SC([H])([H])OC(=O)OOC([H])([H])OC([H])([H])C([H])([H])[H])C([H])([H])[H],urban,temperature > 40,0.3595467032967033,True
+CCO,water,UV_light,0.19999999999999998,True
+[H]N=C([H])OC(=O)C([H])([H])[H],agriculture,temperature > 30,0.31500000000000006,True
+[H]N=C([H])C([H])(O[H])OC([H])([H])N([H])C(=O)C([H])([H])[H],agriculture,temperature > 30,0.3444444444444445,True
+[H]OC(=O)OC([H])(C([H])([H])[H])C([H])([H])[H],urban,temperature > 40,0.3226190476190476,True
+[H]C(=O)OC(=O)C([H])([H])SSC([H])([H])SC([H])([H])[H],water,pH > 8,0.3458441558441559,True
+[H]OC(=O)OC(=O)C([H])([H])[H],urban,moisture,0.30238095238095236,True
+[H]C(=NN([H])C(=O)N([H])[H])OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.3616666666666667,True
+[H]SSC([H])([H])OC([H])([H])C([H])([H])[H],water,pH > 8,0.2875,True
+[H]SSC([H])([H])OC([H])([H])C([H])([H])[H],water,UV_light,0.2875,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,pH > 8,0.37589285714285714,True
+[H]C(=NN([H])[H])OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.3226190476190476,True
+[H]SSC([H])([H])C(=O)OC(=O)C([H])([H])SC([H])([H])[H],water,UV_light,0.35090909090909095,True
+[H]OC(=O)OC([H])([H])C([H])([H])[H],urban,temperature > 40,0.34,True
+[H]SSC([H])([H])OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.35944444444444446,True
+CCO,agriculture,pH < 5,0.19999999999999998,True
+[H]C(=O)OC(=O)C([H])([H])SSC([H])([H])OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.37416666666666665,True
+[H]OC(=O)C([H])(O[H])OC([H])([H])OC(=O)C([H])([H])[H],agriculture,temperature > 30,0.3845454545454546,True
+[H]N=C([H])OC(=O)N([H])C(=O)N([H])C(=O)C([H])([H])[H],agriculture,pH < 5,0.34090909090909094,True
+[H]SC([H])(SC([H])([H])OC(=O)C([H])([H])[H])C([H])([H])[H],urban,moisture,0.3208333333333333,True
+CCO,water,pH > 8,0.19999999999999998,True
+[H]C(=NN([H])[H])N=C([H])N([H])C(=O)OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.36704545454545456,True
+[H]OC([H])(OC([H])([H])OC(=O)OC(=O)C([H])([H])[H])C([H])=NN([H])[H],agriculture,pH < 5,0.4112087912087912,True
+[H]N([H])C(=O)N([H])C(=O)C([H])([H])[H],agriculture,temperature > 30,0.2714285714285714,True
+[H]SSC([H])([H])OC([H])([H])C([H])([H])[H],water,pH > 8,0.2875,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.3476190476190476,True
+[H]OC(=O)OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.34,True
+[H]OC(=O)OC([H])([H])SSC([H])([H])SC([H])([H])[H],water,oxidation,0.3422222222222222,True
+[H]OOC([H])([H])OC([H])([H])C([H])([H])[H],urban,temperature > 40,0.3275,True
+CCO,water,pH > 8,0.19999999999999998,True
+[H]N=C([H])C([H])(O[H])OC([H])([H])N([H])C(=O)OC([H])([H])C([H])([H])[H],agriculture,microbial_presence,0.3670454545454546,True
+[H]OC(=O)OC([H])([H])C(=O)OC(=O)C([H])([H])SC([H])([H])[H],water,oxidation,0.3776923076923077,True
+[H]OC([H])(OC([H])([H])N([H])C(=O)C([H])([H])[H])C(=O)N([H])[H],agriculture,microbial_presence,0.3572727272727273,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,UV_light,0.37589285714285714,True
+[H]OC([H])(OC([H])([H])OC(=O)OC([H])([H])C([H])([H])[H])C(=O)N([H])[H],agriculture,pH < 5,0.40448717948717955,True
+CCO,agriculture,microbial_presence,0.19999999999999998,True
+[H]OB(OC([H])([H])OOC(=O)O[H])C([H])([H])OOC([H])([H])[H],urban,moisture,0.3607371794871795,True
+[H]OC([H])(OC([H])([H])OC([H])([H])C([H])([H])[H])C([H])=NC([H])=NN([H])[H],agriculture,pH < 5,0.364935064935065,True
+CCO,agriculture,microbial_presence,0.19999999999999998,True
+[H]OC([H])(OC([H])([H])N([H])N=C([H])N=C([H])N([H])C(=O)C([H])([H])[H])C([H])([H])[H],agriculture,temperature > 30,0.3414835164835165,True
+[H]N=C([H])C([H])(O[H])OC([H])([H])N([H])N=C([H])OC(=O)C([H])([H])[H],agriculture,pH < 5,0.3580586080586081,True
+[H]SSC([H])([H])OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.35944444444444446,True
+CCO,agriculture,pH < 5,0.19999999999999998,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,oxidation,0.37589285714285714,True
+[H]C(=O)OC(=O)OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,oxidation,0.4276923076923077,True
+[H]N=C([H])N([H])N=C([H])N([H])C(=O)C([H])([H])[H],agriculture,pH < 5,0.3208333333333333,True
+CCO,agriculture,microbial_presence,0.19999999999999998,True
+[H]OC([H])(OC([H])([H])N([H])C(=O)C([H])([H])[H])C([H])=NC(=O)N([H])[H],agriculture,temperature > 30,0.35461538461538467,True
+[H]OB(OC([H])([H])SC([H])(S[H])C([H])([H])[H])C([H])([H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,moisture,0.30641025641025643,True
+[H]OC([H])(OC([H])([H])N=C([H])OC([H])([H])C([H])([H])[H])C([H])([H])[H],agriculture,pH < 5,0.32722222222222225,True
+[H]OC(=O)N=C([H])N([H])C(=O)OC(=O)C([H])([H])[H],agriculture,temperature > 30,0.34204545454545454,True
+[H]N=C([H])N([H])C(=O)C([H])([H])[H],agriculture,pH < 5,0.29000000000000004,True
+[H]OC([H])(OC([H])([H])N([H])N=C([H])N([H])C(=O)C([H])([H])[H])C(=O)N([H])[H],agriculture,temperature > 30,0.3568681318681319,True
+[H]SSC([H])([H])SC([H])([H])[H],water,oxidation,0.28,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,UV_light,0.37589285714285714,True
+[H]N([H])C(=O)N([H])C(=O)C([H])([H])[H],agriculture,microbial_presence,0.2714285714285714,True
+CCO,agriculture,microbial_presence,0.19999999999999998,True
+[H]SSC([H])([H])SC([H])([H])[H],water,pH > 8,0.28,True
+[H]C(=NC(=O)N([H])[H])N([H])C(=O)C([H])([H])[H],agriculture,temperature > 30,0.3083333333333333,True
+CCO,water,UV_light,0.19999999999999998,True
+[H]OB(O[H])C([H])([H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,temperature > 40,0.3075,True
+[H]OB(OC(=O)O[H])C([H])([H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,temperature > 40,0.3495454545454546,True
+[H]OC([H])(OC([H])([H])OC([H])([H])C([H])([H])[H])C([H])([H])[H],agriculture,temperature > 30,0.34589285714285717,True
+[H]OOC([H])([H])OC(=O)OB(O[H])C([H])([H])OC([H])(C([H])([H])[H])C([H])([H])[H],urban,moisture,0.3675824175824176,True
+[H]OB(O[H])C([H])([H])OC([H])(C([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.29999999999999993,True
+[H]OOC([H])([H])OB(O[H])C([H])([H])OC(=O)OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.3747252747252747,True
+[H]C(=O)OC(=O)SC([H])([H])[H],water,pH > 8,0.3345238095238095,True
+[H]OOC([H])([H])OB(O[H])C([H])([H])OC(=O)OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.3747252747252747,True
+[H]OB(OC(=O)O[H])C([H])([H])OC(=O)C([H])([H])[H],urban,temperature > 40,0.37068181818181817,True
+[H]C(=O)OC(=O)C([H])([H])SC([H])([H])[H],water,oxidation,0.3571428571428571,True
+[H]C(=O)OC(=O)C([H])([H])SSC([H])([H])SC([H])([H])[H],water,pH > 8,0.3458441558441559,True
+CCO,water,oxidation,0.19999999999999998,True
+[H]OC(=O)OC([H])([H])C([H])([H])[H],urban,moisture,0.34,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.3476190476190476,True
+[H]N=C([H])N([H])C(=O)N([H])N=C([H])OC([H])([H])C([H])([H])[H],agriculture,microbial_presence,0.33727272727272734,True
+[H]C(=O)OC(=O)C([H])([H])SC([H])([H])[H],water,UV_light,0.3571428571428571,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,oxidation,0.3476190476190476,True
+[H]C(=O)OC(=O)OC(=O)OC([H])([H])SC([H])([H])[H],water,oxidation,0.4159090909090909,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,oxidation,0.3476190476190476,True
+[H]OB(O[H])C([H])([H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.3075,True
+[H]OC(=O)OC([H])(C([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.3226190476190476,True
+[H]OB(O[H])C([H])([H])OOC([H])([H])C([H])(S[H])SC([H])([H])OC(=O)C([H])([H])[H],urban,temperature > 40,0.3376190476190476,True
+[H]OC(=O)OC([H])([H])C([H])([H])[H],urban,temperature > 40,0.34,True
+[H]OC(=O)N([H])C(=O)OC([H])([H])C([H])([H])[H],agriculture,pH < 5,0.35,True
+[H]OC(=O)N=C([H])N([H])C(=O)OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.34204545454545454,True
+[H]C(=O)OC(=O)OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,pH > 8,0.4276923076923077,True
+[H]OOC([H])([H])OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.3275,True
+[H]OC(=O)OC([H])([H])C([H])([H])[H],urban,moisture,0.34,True
+[H]C(=NN([H])[H])N=C([H])OC([H])([H])C([H])([H])[H],agriculture,temperature > 30,0.3187499999999999,True
+CCO,agriculture,microbial_presence,0.19999999999999998,True
+[H]OOC([H])([H])OB(O[H])C([H])([H])OC(=O)C([H])([H])[H],urban,temperature > 40,0.35590909090909095,True
+[H]SSC([H])([H])OC(=O)OC([H])([H])SC([H])([H])[H],water,oxidation,0.35944444444444446,True
+[H]OC(=O)OOC([H])([H])C([H])(S[H])SC([H])([H])OC(=O)C([H])([H])[H],urban,moisture,0.36291208791208796,True
+[H]SSC([H])([H])C(=O)OC(=O)OC([H])([H])C([H])([H])[H],water,pH > 8,0.37704545454545446,True
+[H]SC([H])(SC([H])([H])OOC([H])([H])OOC([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.31488636363636363,True
+[H]N=C([H])OC(=O)OC([H])([H])C([H])([H])[H],agriculture,microbial_presence,0.36339285714285713,True
+[H]OC([H])(OC([H])([H])N([H])N=C([H])OC(=O)C([H])([H])[H])C([H])([H])[H],agriculture,temperature > 30,0.34886363636363643,True
+[H]N([H])C(=O)OC([H])([H])C([H])([H])[H],agriculture,pH < 5,0.355,True
+[H]OC(=O)OOC([H])([H])C([H])(S[H])SC([H])([H])OC(=O)C([H])([H])[H],urban,temperature > 40,0.36291208791208796,True
+[H]OC([H])(OC([H])([H])N([H])C(=O)C([H])([H])[H])C([H])([H])[H],agriculture,pH < 5,0.3291666666666666,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,pH > 8,0.37589285714285714,True
+[H]OC(=O)OC([H])(C([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.3226190476190476,True
+[H]OOC([H])([H])OC([H])(C([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.3172619047619047,True
+[H]OB(OC([H])([H])SC([H])(S[H])C([H])([H])[H])C([H])([H])OC(=O)OC([H])([H])C([H])([H])[H],urban,moisture,0.3498214285714286,True
+[H]OC(=O)OC(=O)C([H])([H])[H],urban,moisture,0.30238095238095236,True
+[H]OOC([H])([H])OC(=O)C([H])([H])[H],urban,moisture,0.3595238095238095,True
+[H]OC(=O)N=C([H])N([H])N=C([H])OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.34318181818181814,True
+[H]N=C([H])N([H])C(=O)N([H])N=C([H])OC(=O)C([H])([H])[H],agriculture,temperature > 30,0.35454545454545455,True
+CCO,water,UV_light,0.19999999999999998,True
+CCO,agriculture,pH < 5,0.19999999999999998,True
+[H]OC(=O)C([H])(S[H])SC([H])([H])OOC([H])([H])OOC([H])([H])[H],urban,moisture,0.33461538461538465,True
+[H]OB(O[H])C([H])([H])OC([H])(C([H])([H])[H])C([H])([H])[H],urban,temperature > 40,0.29999999999999993,True
+[H]SC([H])(SC([H])([H])OOC([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.28875,True
+[H]OB(OC(=O)O[H])C([H])([H])OOC([H])([H])OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.3607371794871795,True
+[H]C(=NN([H])[H])OC([H])([H])C([H])([H])[H],agriculture,temperature > 30,0.30000000000000004,True
+[H]OB(O[H])C([H])([H])OOC([H])([H])OC([H])(C([H])([H])[H])C([H])([H])[H],urban,mechanical_stress,0.3258441558441559,True
+[H]C(=O)OC(=O)SC([H])([H])[H],water,pH > 8,0.3345238095238095,True
+[H]OC(=O)OOC([H])([H])[H],urban,moisture,0.34,True
+[H]OOC([H])([H])C([H])(S[H])SC([H])([H])OC([H])([H])C([H])([H])[H],urban,moisture,0.3085714285714286,True
+[H]OB(OC([H])([H])SC([H])(S[H])C(=O)O[H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,moisture,0.3261904761904762,True
+[H]SSC([H])([H])SC([H])([H])[H],water,UV_light,0.28,True
+[H]OOC([H])([H])OC([H])([H])C([H])([H])[H],urban,mechanical_stress,0.3275,True
+[H]N=C([H])N([H])C(=O)OC(=O)C([H])([H])[H],agriculture,microbial_presence,0.35,True
+[H]OC(=O)OC([H])([H])SC([H])([H])[H],water,UV_light,0.3476190476190476,True
+[H]OC(=O)OC([H])([H])OC([H])([H])C([H])([H])[H],water,UV_light,0.37589285714285714,True
+[H]OC([H])(OC([H])([H])N=C([H])N([H])N=C([H])OC(=O)C([H])([H])[H])C([H])([H])[H],agriculture,temperature > 30,0.35219780219780217,True
+[H]C(=O)OC(=O)OC([H])([H])C([H])([H])[H],water,UV_light,0.39196428571428577,True
+[H]OC([H])(OC([H])([H])N=C([H])N([H])C(=O)OC(=O)C([H])([H])[H])C([H])([H])[H],agriculture,temperature > 30,0.37439560439560443,True
+[H]OOC([H])([H])OB(O[H])C([H])([H])OC([H])([H])C([H])([H])[H],urban,moisture,0.33079365079365075,True
+[H]N=C([H])C([H])(O[H])OC([H])([H])OC(=O)C([H])([H])[H],agriculture,temperature > 30,0.3816666666666667,True
+[H]OC(=O)C([H])(O[H])OC([H])([H])OC([H])([H])C([H])([H])[H],agriculture,microbial_presence,0.36444444444444446,True
+[H]C(=O)OC(=O)OC([H])([H])C([H])([H])[H],water,UV_light,0.39196428571428577,True
+CCO,agriculture,microbial_presence,0.19999999999999998,True
+[H]OB(O[H])C([H])([H])OC(=O)OOC([H])([H])OC(=O)C([H])([H])[H],urban,temperature > 40,0.3901098901098901,True
+[H]OB(O[H])C([H])([H])OC(=O)C([H])(S[H])SC([H])([H])OC([H])([H])C([H])([H])[H],urban,temperature > 40,0.33949175824175826,True
+[H]OC(=O)N([H])C(=O)N=C([H])OC(=O)C([H])([H])[H],agriculture,temperature > 30,0.32954545454545453,True
+[H]OC([H])(OC([H])([H])OC([H])([H])C([H])([H])[H])C([H])([H])[H],agriculture,pH < 5,0.34589285714285717,True
+[H]OC(=O)N([H])N=C([H])C([H])(O[H])OC([H])([H])OC([H])([H])C([H])([H])[H],agriculture,microbial_presence,0.3747252747252747,True
+[H]N([H])C(=O)OC([H])([H])C([H])([H])[H],agriculture,microbial_presence,0.355,True
+CCO,water,oxidation,0.19999999999999998,True
+[H]C(=O)OC(=O)C([H])([H])SSC([H])([H])SC([H])([H])[H],water,oxidation,0.3458441558441559,True
+[H]C(=O)OC(=O)OC([H])([H])C([H])([H])[H],water,UV_light,0.39196428571428577,True
